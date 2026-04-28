@@ -1,0 +1,10 @@
+P1;Product1;97
+P2;Product2;13
+P3;Product3;66
+P4;Product4;36
+P5;Product5;51
+P6;Product6;22
+P7;Product7;104
+P8;Product8;97
+P9;Product9;53
+P10;Product10;84
